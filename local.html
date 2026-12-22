@@ -3,27 +3,20 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Guide Local — Escale Paisible</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <title>Que faire à Mantes-la-Jolie, Giverny et dans le Vexin | Escale Paisible</title>
+<meta name="description" content="Préparez votre séjour à Mantes-la-Jolie : Giverny, bords de Seine, Vexin, Thoiry, restaurants et commerces.">
+<link rel="canonical" href="https://project-1w1s9.vercel.app/local.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Que faire à Mantes-la-Jolie, Giverny et dans le Vexin | Escale Paisible">
+<meta property="og:description" content="Préparez votre séjour à Mantes-la-Jolie : Giverny, bords de Seine, Vexin, Thoiry, restaurants et commerces.">
+<meta property="og:url" content="https://project-1w1s9.vercel.app/local.html">
+<meta property="og:image" content="https://project-1w1s9.vercel.app/assets/Images/giverny.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+
+    <link rel="stylesheet" href="assets/tailwind.css">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-    <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "primary": "#bdc2ff",
-              "on-primary": "#131e8c",
-              "background": "#131313",
-              "surface-container-low": "#1c1b1b",
-              "surface-container-high": "#2a2a2a",
-              "surface-container-lowest": "#0e0e0e"
-            },
-            fontFamily: { "headline": ["Noto Serif", "serif"], "body": ["Inter", "sans-serif"] }
-          }
-        }
-      }
-    </script>
+    
     <style>
       * { -webkit-font-smoothing: antialiased; }
       html { scroll-behavior: smooth; }
@@ -129,33 +122,35 @@
       }
       .scroll-indicator { animation: scrollBounce 2s ease-in-out infinite; }
     </style>
+<link rel="stylesheet" href="assets/escale-audit.css">
+<script src="assets/escale-audit.js" defer></script>
 </head>
-<body class="bg-[#131313] text-[#e5e2e1] font-body antialiased overflow-x-hidden pb-16 md:pb-0">
+<body class="bg-[#131313] text-[#e5e2e1] font-body antialiased overflow-x-hidden pb-16 md:pb-0"><a class="ep-skip" href="#destinations">Aller au contenu</a>
 
 <div id="progress-bar"></div>
 
 <!-- NAV -->
 <nav id="main-nav" class="fixed top-0 w-full z-50 bg-transparent backdrop-blur-xl transition-all duration-500">
     <div class="flex justify-between items-center w-full px-8 py-7 max-w-7xl mx-auto transition-all duration-500">
-        <a href="index.html" class="text-xl font-light tracking-[0.12em] uppercase font-headline text-white hover:text-primary transition-colors duration-300">
+        <a href="./" class="text-xl font-light tracking-[0.12em] uppercase font-headline text-white hover:text-primary transition-colors duration-300">
             Escale Paisible
         </a>
         <div class="hidden md:flex items-center gap-10">
             <div class="flex items-center gap-8 text-[11px] uppercase tracking-widest pr-10" style="border-right: 1px solid rgba(255,255,255,0.08)">
-                <a href="index.html#appartement" class="text-white/50 hover:text-white transition-colors duration-300">L'Appartement</a>
-                <a href="index.html#equipements" class="text-white/50 hover:text-white transition-colors duration-300">Équipements</a>
+                <a href="./#appartement" class="text-white/50 hover:text-white transition-colors duration-300">L'Appartement</a>
+                <a href="./#equipements" class="text-white/50 hover:text-white transition-colors duration-300">Équipements</a>
                 <a href="#" class="text-primary">Guide Local</a>
                 <a href="gallerie.html" class="text-white/50 hover:text-white transition-colors duration-300 flex items-center gap-1.5">
                     Galerie <span class="material-symbols-outlined text-[13px]">photo_library</span>
                 </a>
-                <a href="index.html#avis" class="text-white/50 hover:text-white transition-colors duration-300">Avis</a>
+                <a href="./#avis" class="text-white/50 hover:text-white transition-colors duration-300">Avis</a>
             </div>
             <div class="flex items-center gap-3 text-[10px] font-bold tracking-widest uppercase">
                 <button onclick="location.href='index.html'" class="text-primary">FR</button>
                 <span class="text-white/20">|</span>
-                <a href="en.html" class="text-white/30 hover:text-white/80 transition-colors">EN</a>
+                <a href="en.html" class="text-white/60 hover:text-white/80 transition-colors">EN</a>
             </div>
-            <a href="index.html#reserver" class="btn-primary text-on-primary px-6 py-2.5 font-semibold text-[11px] uppercase tracking-wider rounded-sm">
+            <a href="./#reserver" class="btn-primary text-on-primary px-6 py-2.5 font-semibold text-[11px] uppercase tracking-wider rounded-sm">
                 Réserver
             </a>
         </div>
@@ -165,7 +160,7 @@
 <!-- HERO -->
 <header class="relative h-[60vh] min-h-[440px] w-full flex items-end overflow-hidden">
     <div class="absolute inset-0">
-        <img src="assets/Images/giverny.jpg" alt="Giverny — Les jardins de Monet"
+        <img decoding="async" fetchpriority="high" src="assets/optimized/giverny-1600.webp" srcset="assets/optimized/giverny-640.webp 640w, assets/optimized/giverny-1600.webp 1600w" sizes="100vw" alt="Giverny — Les jardins de Monet"
              id="hero-img" class="w-full h-full object-cover scale-105"
              style="transition: transform 8s cubic-bezier(0.2,0,0,1); transform-origin: center 40%"/>
         <div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-black/40 to-black/30"></div>
@@ -185,7 +180,7 @@
         </div>
     </div>
     <div class="absolute bottom-8 left-1/2 -translate-x-1/2 scroll-indicator">
-        <span class="material-symbols-outlined text-white/30 text-lg">keyboard_arrow_down</span>
+        <span class="material-symbols-outlined text-white/60 text-lg">keyboard_arrow_down</span>
     </div>
 </header>
 
@@ -223,7 +218,7 @@
 
             <div data-animate data-delay="100" class="dest-card md:col-span-3">
                 <div class="aspect-[4/5] overflow-hidden">
-                    <img src="assets/Images/church.jpg" alt="Collégiale Notre-Dame" class="w-full h-full object-cover"/>
+                    <img decoding="async" loading="lazy" src="assets/optimized/church-1600.webp" srcset="assets/optimized/church-640.webp 640w, assets/optimized/church-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Collégiale Notre-Dame" class="w-full h-full object-cover"/>
                 </div>
                 <div class="p-6 relative z-10">
                     <div class="flex justify-between items-start mb-3">
@@ -232,13 +227,13 @@
                             <span class="material-symbols-outlined text-[10px]">directions_walk</span>1KM
                         </span>
                     </div>
-                    <p class="text-sm text-white/40 italic font-light leading-relaxed">Monument gothique de 1150. Un joyau à deux pas.</p>
+                    <p class="text-sm text-white/70 italic font-light leading-relaxed">Monument gothique de 1150. Un joyau à deux pas.</p>
                 </div>
             </div>
 
             <div data-animate data-delay="200" class="dest-card md:col-span-6">
                 <div class="aspect-[16/10] overflow-hidden">
-                    <img src="assets/Images/giverny.jpg" alt="Giverny — Jardins de Monet" class="w-full h-full object-cover"/>
+                    <img decoding="async" loading="lazy" src="assets/optimized/giverny-1600.webp" srcset="assets/optimized/giverny-640.webp 640w, assets/optimized/giverny-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Giverny — Jardins de Monet" class="w-full h-full object-cover"/>
                 </div>
                 <div class="p-6 relative z-10">
                     <div class="flex justify-between items-start mb-3">
@@ -247,13 +242,13 @@
                             <span class="material-symbols-outlined text-[10px]">directions_car</span>25KM
                         </span>
                     </div>
-                    <p class="text-sm text-white/40 italic font-light leading-relaxed">La Maison et les Jardins de Claude Monet. L'impressionnisme prend vie sous vos yeux.</p>
+                    <p class="text-sm text-white/70 italic font-light leading-relaxed">La Maison et les Jardins de Claude Monet. L'impressionnisme prend vie sous vos yeux.</p>
                 </div>
             </div>
 
             <div data-animate data-delay="300" class="dest-card md:col-span-3">
                 <div class="aspect-[4/5] overflow-hidden">
-                    <img src="assets/Images/museum.jpg" alt="Musée de l'Hôtel-Dieu" class="w-full h-full object-cover"/>
+                    <img decoding="async" loading="lazy" src="assets/optimized/museum-1600.webp" srcset="assets/optimized/museum-640.webp 640w, assets/optimized/museum-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Musée de l'Hôtel-Dieu" class="w-full h-full object-cover"/>
                 </div>
                 <div class="p-6 relative z-10">
                     <div class="flex justify-between items-start mb-3">
@@ -262,59 +257,59 @@
                             <span class="material-symbols-outlined text-[10px]">directions_walk</span>1KM
                         </span>
                     </div>
-                    <p class="text-sm text-white/40 italic font-light leading-relaxed">Histoire locale et art au cœur de la ville.</p>
+                    <p class="text-sm text-white/70 italic font-light leading-relaxed">Histoire locale et art au cœur de la ville.</p>
                 </div>
             </div>
 
             <div data-animate data-delay="100" class="dest-card md:col-span-3">
                 <div class="aspect-square overflow-hidden">
-                    <img src="assets/Images/vetheuil.jpg" alt="Vétheuil" class="w-full h-full object-cover"/>
+                    <img decoding="async" loading="lazy" src="assets/optimized/vetheuil-1600.webp" srcset="assets/optimized/vetheuil-640.webp 640w, assets/optimized/vetheuil-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Vétheuil" class="w-full h-full object-cover"/>
                 </div>
                 <div class="p-5 relative z-10">
                     <div class="flex justify-between items-start mb-2">
                         <h3 class="font-headline text-base">Vétheuil</h3>
                         <span class="dist-badge"><span class="material-symbols-outlined text-[10px]">directions_car</span>12KM</span>
                     </div>
-                    <p class="text-xs text-white/40 italic font-light">Village pittoresque ayant inspiré les impressionnistes.</p>
+                    <p class="text-xs text-white/70 italic font-light">Village pittoresque ayant inspiré les impressionnistes.</p>
                 </div>
             </div>
 
             <div data-animate data-delay="200" class="dest-card md:col-span-3">
                 <div class="aspect-square overflow-hidden">
-                    <img src="assets/Images/seine.jpg" alt="Bords de Seine" class="w-full h-full object-cover"/>
+                    <img decoding="async" loading="lazy" src="assets/optimized/seine-1600.webp" srcset="assets/optimized/seine-640.webp 640w, assets/optimized/seine-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Bords de Seine" class="w-full h-full object-cover"/>
                 </div>
                 <div class="p-5 relative z-10">
                     <div class="flex justify-between items-start mb-2">
                         <h3 class="font-headline text-base">Bords de Seine</h3>
                         <span class="dist-badge"><span class="material-symbols-outlined text-[10px]">directions_walk</span>200M</span>
                     </div>
-                    <p class="text-xs text-white/40 italic font-light">Randonnée et nature au fil de l'eau.</p>
+                    <p class="text-xs text-white/70 italic font-light">Randonnée et nature au fil de l'eau.</p>
                 </div>
             </div>
 
             <div data-animate data-delay="300" class="dest-card md:col-span-3">
                 <div class="aspect-square overflow-hidden">
-                    <img src="assets/Images/vexin.jpg" alt="Vexin Français" class="w-full h-full object-cover"/>
+                    <img decoding="async" loading="lazy" src="assets/optimized/vexin-1600.webp" srcset="assets/optimized/vexin-640.webp 640w, assets/optimized/vexin-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Vexin Français" class="w-full h-full object-cover"/>
                 </div>
                 <div class="p-5 relative z-10">
                     <div class="flex justify-between items-start mb-2">
                         <h3 class="font-headline text-base">Vexin Français</h3>
                         <span class="dist-badge"><span class="material-symbols-outlined text-[10px]">directions_car</span>23KM</span>
                     </div>
-                    <p class="text-xs text-white/40 italic font-light">Parc naturel aux villages en pierre intemporels.</p>
+                    <p class="text-xs text-white/70 italic font-light">Parc naturel aux villages en pierre intemporels.</p>
                 </div>
             </div>
 
             <div data-animate data-delay="400" class="dest-card md:col-span-3">
                 <div class="aspect-square overflow-hidden">
-                    <img src="assets/Images/roche.jpg" alt="La Roche-Guyon" class="w-full h-full object-cover"/>
+                    <img decoding="async" loading="lazy" src="assets/optimized/roche-1600.webp" srcset="assets/optimized/roche-640.webp 640w, assets/optimized/roche-1600.webp 1280w" sizes="(max-width: 767px) 100vw, 50vw" alt="La Roche-Guyon" class="w-full h-full object-cover"/>
                 </div>
                 <div class="p-5 relative z-10">
                     <div class="flex justify-between items-start mb-2">
                         <h3 class="font-headline text-base">La Roche-Guyon</h3>
                         <span class="dist-badge"><span class="material-symbols-outlined text-[10px]">directions_car</span>17KM</span>
                     </div>
-                    <p class="text-xs text-white/40 italic font-light">Village classé, château et donjon troglodyte.</p>
+                    <p class="text-xs text-white/70 italic font-light">Village classé, château et donjon troglodyte.</p>
                 </div>
             </div>
 
@@ -322,7 +317,7 @@
             <div data-animate data-delay="200" class="dest-card md:col-span-12">
                 <div class="grid grid-cols-1 lg:grid-cols-2">
                     <div class="h-64 lg:h-80 overflow-hidden">
-                        <img src="assets/Images/thoiry.jpg" alt="Parc de Thoiry" class="w-full h-full object-cover"/>
+                        <img decoding="async" loading="lazy" src="assets/optimized/thoiry-1600.webp" srcset="assets/optimized/thoiry-640.webp 640w, assets/optimized/thoiry-1600.webp 1280w" sizes="(max-width: 767px) 100vw, 50vw" alt="Parc de Thoiry" class="w-full h-full object-cover"/>
                     </div>
                     <div class="p-10 lg:p-14 flex flex-col justify-center relative z-10">
                         <div class="flex items-start justify-between mb-5">
@@ -366,13 +361,13 @@
                     </div>
                     <div class="text-right">
                         <span class="dist-badge block mb-1.5"><span class="material-symbols-outlined text-[10px]">directions_walk</span>1KM</span>
-                        <span class="text-white/30 text-xs font-light">20 – 30 €</span>
+                        <span class="text-white/60 text-xs font-light">20 – 30 €</span>
                     </div>
                 </div>
                 <h3 class="font-headline text-2xl mb-1">Dalla Famiglia</h3>
                 <p class="text-primary/60 text-xs mb-5 uppercase tracking-widest font-semibold">Italien</p>
                 <div class="h-px bg-white/5 mb-5"></div>
-                <p class="text-white/40 text-sm font-light leading-relaxed">Authenticité italienne et accueil chaleureux. La cantine du quartier.</p>
+                <p class="text-white/70 text-sm font-light leading-relaxed">Authenticité italienne et accueil chaleureux. La cantine du quartier.</p>
             </div>
 
             <div data-animate data-delay="200" class="resto-card">
@@ -382,13 +377,13 @@
                     </div>
                     <div class="text-right">
                         <span class="dist-badge block mb-1.5"><span class="material-symbols-outlined text-[10px]">directions_walk</span>1KM</span>
-                        <span class="text-white/30 text-xs font-light">20 – 30 €</span>
+                        <span class="text-white/60 text-xs font-light">20 – 30 €</span>
                     </div>
                 </div>
                 <h3 class="font-headline text-2xl mb-1">Jack &amp; Joey</h3>
                 <p class="text-primary/60 text-xs mb-5 uppercase tracking-widest font-semibold">Burgers artisanaux</p>
                 <div class="h-px bg-white/5 mb-5"></div>
-                <p class="text-white/40 text-sm font-light leading-relaxed">Ingrédients sourcés localement. Pour les amoureux de qualité.</p>
+                <p class="text-white/70 text-sm font-light leading-relaxed">Ingrédients sourcés localement. Pour les amoureux de qualité.</p>
             </div>
 
             <div data-animate data-delay="300" class="resto-card">
@@ -398,13 +393,13 @@
                     </div>
                     <div class="text-right">
                         <span class="dist-badge block mb-1.5"><span class="material-symbols-outlined text-[10px]">directions_walk</span>850M</span>
-                        <span class="text-white/30 text-xs font-light">19 – 21 €</span>
+                        <span class="text-white/60 text-xs font-light">19 – 21 €</span>
                     </div>
                 </div>
                 <h3 class="font-headline text-2xl mb-1">Ô Baradise</h3>
                 <p class="text-primary/60 text-xs mb-5 uppercase tracking-widest font-semibold">Tapas &amp; Cocktails</p>
                 <div class="h-px bg-white/5 mb-5"></div>
-                <p class="text-white/40 text-sm font-light leading-relaxed">Ambiance décontractée et créations mixologiques du soir.</p>
+                <p class="text-white/70 text-sm font-light leading-relaxed">Ambiance décontractée et créations mixologiques du soir.</p>
             </div>
 
         </div>
@@ -433,8 +428,8 @@
                         <span class="dist-badge">400M</span>
                     </div>
                     <p class="text-white font-medium mb-1">Intermarché</p>
-                    <p class="text-sm text-white/40 font-light">Lun – Sam · 08h30 – 20h00</p>
-                    <p class="text-sm text-white/40 font-light">Dimanche matin</p>
+                    <p class="text-sm text-white/70 font-light">Lun – Sam · 08h30 – 20h00</p>
+                    <p class="text-sm text-white/70 font-light">Dimanche matin</p>
                 </div>
             </div>
 
@@ -449,8 +444,8 @@
                         <span class="dist-badge">5KM</span>
                     </div>
                     <p class="text-white font-medium mb-1">Carrefour Limay</p>
-                    <p class="text-sm text-white/40 font-light">Ouvert jusqu'à 21h00</p>
-                    <p class="text-sm text-white/40 font-light">Grand choix, parking facile</p>
+                    <p class="text-sm text-white/70 font-light">Ouvert jusqu'à 21h00</p>
+                    <p class="text-sm text-white/70 font-light">Grand choix, parking facile</p>
                 </div>
             </div>
 
@@ -459,15 +454,15 @@
 
     <!-- CTA -->
     <div data-animate class="rounded-3xl overflow-hidden relative">
-        <img src="assets/Images/seine.jpg" alt="Bords de Seine" class="absolute inset-0 w-full h-full object-cover opacity-20"/>
+        <img decoding="async" loading="lazy" src="assets/optimized/seine-1600.webp" srcset="assets/optimized/seine-640.webp 640w, assets/optimized/seine-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Bords de Seine" class="absolute inset-0 w-full h-full object-cover opacity-20"/>
         <div class="absolute inset-0 bg-gradient-to-r from-[#131313] via-[#131313]/80 to-[#131313]/50"></div>
         <div class="relative z-10 p-12 md:p-20 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
             <div>
                 <span class="section-label block mb-4">Prêt à explorer ?</span>
                 <h2 class="font-headline text-4xl md:text-5xl italic text-white">Réservez votre escale.</h2>
-                <p class="text-white/40 font-light mt-3 max-w-md">Disponibilités en temps réel. Toutes ces merveilles vous attendent.</p>
+                <p class="text-white/70 font-light mt-3 max-w-md">Disponibilités en temps réel. Toutes ces merveilles vous attendent.</p>
             </div>
-            <a href="index.html#reserver" class="btn-primary text-on-primary px-10 py-5 text-[11px] uppercase tracking-widest font-bold rounded-sm shrink-0">
+            <a href="./#reserver" class="btn-primary text-on-primary px-10 py-5 text-[11px] uppercase tracking-widest font-bold rounded-sm shrink-0">
                 Vérifier les disponibilités
             </a>
         </div>
@@ -476,14 +471,14 @@
 </main>
 
 <!-- FOOTER -->
-<footer class="py-12 bg-[#0a0a0a]">
+<section class="ep-section"><h2>Un séjour adapté à vos envies</h2><div class="ep-cards"><a href="sejours.html#giverny"><img src="assets/optimized/giverny-1600.webp" srcset="assets/optimized/giverny-640.webp 640w, assets/optimized/giverny-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" loading="lazy" decoding="async" alt="Jardin à Giverny"><h3>Giverny et les impressionnistes</h3><p>Une escapade entre culture et jardin.</p></a><a href="sejours.html#evenements"><img src="assets/optimized/church-1600.webp" srcset="assets/optimized/church-640.webp 640w, assets/optimized/church-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" loading="lazy" decoding="async" alt="Patrimoine de Mantes-la-Jolie"><h3>Salons et événements du Mantois</h3><p>Préparez votre déplacement et vérifiez les dates.</p></a><a href="sejours.html#professionnels"><img src="assets/optimized/Ordi-1600.webp" srcset="assets/optimized/Ordi-640.webp 640w, assets/optimized/Ordi-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" loading="lazy" decoding="async" alt="Ordinateur dans le logement"><h3>Déplacements professionnels</h3><p>Un logement au calme pour vos nuits en mission.</p></a></div></section><footer class="py-12 bg-[#0a0a0a]">
     <div class="max-w-7xl mx-auto px-8">
         <div class="h-px bg-gradient-to-r from-transparent via-white/8 to-transparent mb-10"></div>
         <div class="flex flex-col md:flex-row justify-between items-center gap-4">
             <p class="text-[10px] uppercase tracking-[0.2em] text-white/20">© 2026 Escale Paisible · Mantes-la-Jolie</p>
-            <div class="flex gap-8 text-[11px] text-white/30">
+            <div class="flex gap-8 text-[11px] text-white/60">
                 <a href="gallerie.html" class="hover:text-white/70 transition-colors">Galerie</a>
-                <a href="index.html#reserver" class="hover:text-white/70 transition-colors">Réserver</a>
+                <a href="./#reserver" class="hover:text-white/70 transition-colors">Réserver</a>
                 <a href="reglement.html" class="hover:text-white/70 transition-colors">Règlement</a>
             </div>
         </div>
@@ -491,7 +486,7 @@
 </footer>
 
 <!-- FLOATING WHATSAPP -->
-<a href="https://wa.me/33683525699" target="_blank" class="fixed bottom-8 right-8 z-[100] group flex items-center gap-3"
+<a href="https://wa.me/33683525699" target="_blank" rel="noopener noreferrer" class="fixed bottom-8 right-8 z-[100] group flex items-center gap-3"
    style="transition: all 0.4s cubic-bezier(0.2,0,0,1);">
     <span class="btn-primary text-on-primary text-[11px] uppercase tracking-widest px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 whitespace-nowrap shadow-xl font-semibold">
         Une question ?
@@ -504,7 +499,7 @@
 <!-- MOBILE NAV -->
 <nav class="md:hidden fixed bottom-0 left-0 w-full bg-[#0e0e0e]/95 backdrop-blur-2xl flex justify-around items-center px-4 pb-6 pt-3 z-50"
      style="border-top: 1px solid rgba(255,255,255,0.05)">
-    <a class="flex flex-col items-center text-white/30 hover:text-white/70 transition-colors" href="index.html">
+    <a class="flex flex-col items-center text-white/60 hover:text-white/70 transition-colors" href="./">
         <span class="material-symbols-outlined text-xl">home</span>
         <span class="text-[9px] uppercase mt-1 tracking-widest">Accueil</span>
     </a>
@@ -512,11 +507,11 @@
         <span class="material-symbols-outlined text-xl" style="font-variation-settings:'FILL' 1">explore</span>
         <span class="text-[9px] uppercase mt-1 tracking-widest">Guide</span>
     </a>
-    <a class="flex flex-col items-center text-white/30 hover:text-white/70 transition-colors" href="gallerie.html">
+    <a class="flex flex-col items-center text-white/60 hover:text-white/70 transition-colors" href="gallerie.html">
         <span class="material-symbols-outlined text-xl">photo_library</span>
         <span class="text-[9px] uppercase mt-1 tracking-widest">Photos</span>
     </a>
-    <a class="flex flex-col items-center text-white/30 hover:text-white/70 transition-colors" href="index.html#reserver">
+    <a class="flex flex-col items-center text-white/60 hover:text-white/70 transition-colors" href="./#reserver">
         <span class="material-symbols-outlined text-xl">calendar_month</span>
         <span class="text-[9px] uppercase mt-1 tracking-widest">Réserver</span>
     </a>

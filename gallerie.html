@@ -3,26 +3,20 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Escale Paisible | Visite Photo</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <title>Photos de l’appartement avec jardin à Mantes-la-Jolie | Escale Paisible</title>
+<meta name="description" content="Découvrez le salon, la chambre, la cuisine, la salle de bain, le jardin privé et le parking de L’Escale Paisible.">
+<link rel="canonical" href="https://project-1w1s9.vercel.app/gallerie.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Photos de l’appartement avec jardin à Mantes-la-Jolie | Escale Paisible">
+<meta property="og:description" content="Découvrez le salon, la chambre, la cuisine, la salle de bain, le jardin privé et le parking de L’Escale Paisible.">
+<meta property="og:url" content="https://project-1w1s9.vercel.app/gallerie.html">
+<meta property="og:image" content="https://project-1w1s9.vercel.app/assets/Images/Salon.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+
+    <link rel="stylesheet" href="assets/tailwind.css">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-    <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "primary": "#bdc2ff",
-              "on-primary": "#131e8c",
-              "background": "#131313",
-              "surface": "#1c1b1b",
-              "on-surface": "#e5e2e1"
-            },
-            fontFamily: { "headline": ["Noto Serif", "serif"], "body": ["Inter", "sans-serif"] }
-          }
-        }
-      }
-    </script>
+    
     <style>
       /* ─── Base ─────────────────────────────────────── */
       * { -webkit-font-smoothing: antialiased; }
@@ -190,8 +184,10 @@
       }
       .feature-tag .material-symbols-outlined { font-size: 13px; color: #bdc2ff; }
     </style>
+<link rel="stylesheet" href="assets/escale-audit.css">
+<script src="assets/escale-audit.js" defer></script>
 </head>
-<body class="bg-[#131313] text-[#e5e2e1] font-body antialiased overflow-x-hidden">
+<body class="bg-[#131313] text-[#e5e2e1] font-body antialiased overflow-x-hidden"><a class="ep-skip" href="#salon">Aller au contenu</a>
 
 <!-- Progress bar -->
 <div id="progress-bar"></div>
@@ -207,7 +203,7 @@
     <div id="lb-prev" class="lb-btn" onclick="lbNav(-1)" title="Photo précédente (←)">
         <span class="material-symbols-outlined">chevron_left</span>
     </div>
-    <img id="lightbox-img" src="" alt="Photo agrandie"/>
+    <img id="lightbox-img" alt="Photo agrandie"/>
     <div id="lb-next" class="lb-btn" onclick="lbNav(1)" title="Photo suivante (→)">
         <span class="material-symbols-outlined">chevron_right</span>
     </div>
@@ -219,12 +215,12 @@
 ════════════════════════════════════════════════════════ -->
 <nav class="fixed top-0 w-full z-50 bg-[#131313]/90 backdrop-blur-xl transition-all duration-500" style="border-bottom: 1px solid rgba(255,255,255,0.04)">
     <div class="flex justify-between items-center w-full px-8 py-5 max-w-7xl mx-auto">
-        <a href="index.html" class="flex items-center gap-3 text-white/50 hover:text-white transition-colors duration-300 group">
+        <a href="./" class="flex items-center gap-3 text-white/50 hover:text-white transition-colors duration-300 group">
             <span class="material-symbols-outlined text-lg group-hover:-translate-x-0.5 transition-transform">arrow_back</span>
             <span class="font-headline text-base italic tracking-wide">Escale Paisible</span>
         </a>
         <div class="hidden md:block section-label">Visite Photo</div>
-        <a href="index.html#reserver" class="btn-primary text-on-primary px-5 py-2 text-[11px] uppercase tracking-widest font-bold rounded-sm">
+        <a href="./#reserver" class="btn-primary text-on-primary px-5 py-2 text-[11px] uppercase tracking-widest font-bold rounded-sm">
             Réserver
         </a>
     </div>
@@ -235,7 +231,7 @@
 ════════════════════════════════════════════════════════ -->
 <header class="relative h-[55vh] min-h-[400px] w-full flex items-end overflow-hidden">
     <div class="absolute inset-0">
-        <img src="assets/Images/Salon.jpg" alt="Salon — Escale Paisible"
+        <img decoding="async" fetchpriority="high" src="assets/optimized/Salon-1600.webp" srcset="assets/optimized/Salon-640.webp 640w, assets/optimized/Salon-1600.webp 1600w" sizes="100vw" alt="Salon — Escale Paisible"
              class="w-full h-full object-cover scale-105" id="hero-img"
              style="transition: transform 8s cubic-bezier(0.2,0,0,1); transform-origin: center 40%"/>
         <div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-black/30 to-black/20"></div>
@@ -312,7 +308,7 @@
                     <div data-animate>
                         <div class="section-number mb-2">01</div>
                         <h2 class="font-headline text-4xl md:text-5xl italic text-white -mt-4">Salon</h2>
-                        <p class="text-white/40 font-light text-sm mt-4 leading-relaxed">Espace lumineux et chaleureux pour se retrouver en toute détente.</p>
+                        <p class="text-white/70 font-light text-sm mt-4 leading-relaxed">Espace lumineux et chaleureux pour se retrouver en toute détente.</p>
                     </div>
                     <div data-animate data-delay="100" class="flex flex-wrap gap-2">
                         <span class="feature-tag"><span class="material-symbols-outlined">tv</span>Télévision</span>
@@ -325,16 +321,16 @@
 
                 <!-- Photos -->
                 <div class="md:col-span-8 grid grid-cols-2 gap-3">
-                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Salon">
-                        <img src="assets/Images/Salon.jpg" alt="Salon"/>
+                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Salon" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/Salon-1600.webp" srcset="assets/optimized/Salon-640.webp 640w, assets/optimized/Salon-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Salon"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Espace repas">
-                        <img src="assets/Images/SalleAManger.jpg" alt="Espace repas"/>
+                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Espace repas" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/SalleAManger-1600.webp" srcset="assets/optimized/SalleAManger-640.webp 640w, assets/optimized/SalleAManger-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Espace repas"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Entrée">
-                        <img src="assets/Images/Entree.jpg" alt="Entrée"/>
+                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Entrée" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/Entree-1600.webp" srcset="assets/optimized/Entree-640.webp 640w, assets/optimized/Entree-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Entrée"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
                 </div>
@@ -348,7 +344,7 @@
                     <div data-animate>
                         <div class="section-number mb-2">02</div>
                         <h2 class="font-headline text-4xl md:text-5xl italic text-white -mt-4">Cuisine</h2>
-                        <p class="text-white/40 font-light text-sm mt-4 leading-relaxed">Entièrement équipée pour cuisiner comme à la maison.</p>
+                        <p class="text-white/70 font-light text-sm mt-4 leading-relaxed">Entièrement équipée pour cuisiner comme à la maison.</p>
                     </div>
                     <div data-animate data-delay="100" class="flex flex-wrap gap-2 md:justify-end">
                         <span class="feature-tag"><span class="material-symbols-outlined">coffee_maker</span>Nespresso</span>
@@ -358,12 +354,12 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-1 gap-3 order-2 md:order-1">
-                    <div data-animate data-delay="100" class="aspect-video photo-card" onclick="openLightbox(this)" data-caption="Cuisine">
-                        <img src="assets/Images/Cuisine.jpg" alt="Cuisine"/>
+                    <div data-animate data-delay="100" class="aspect-video photo-card" onclick="openLightbox(this)" data-caption="Cuisine" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/Cuisine-1600.webp" srcset="assets/optimized/Cuisine-640.webp 640w, assets/optimized/Cuisine-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Cuisine"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-[21/9] photo-card" onclick="openLightbox(this)" data-caption="Cuisine — vue côté">
-                        <img src="assets/Images/CuisineCote.jpg" alt="Cuisine côté"/>
+                    <div data-animate data-delay="200" class="aspect-[21/9] photo-card" onclick="openLightbox(this)" data-caption="Cuisine — vue côté" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/CuisineCote-1600.webp" srcset="assets/optimized/CuisineCote-640.webp 640w, assets/optimized/CuisineCote-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Cuisine côté"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
                 </div>
@@ -377,7 +373,7 @@
                     <div data-animate>
                         <div class="section-number mb-2">03</div>
                         <h2 class="font-headline text-4xl md:text-5xl italic text-white -mt-4">Espace repas</h2>
-                        <p class="text-white/40 font-light text-sm mt-4 leading-relaxed">Une table conviviale pour vos dîners en famille ou entre amis.</p>
+                        <p class="text-white/70 font-light text-sm mt-4 leading-relaxed">Une table conviviale pour vos dîners en famille ou entre amis.</p>
                     </div>
                     <div data-animate data-delay="100" class="flex flex-wrap gap-2">
                         <span class="feature-tag"><span class="material-symbols-outlined">dining</span>Table 4 personnes</span>
@@ -385,8 +381,8 @@
                     </div>
                 </div>
                 <div class="md:col-span-8">
-                    <div data-animate data-delay="100" class="aspect-video photo-card" onclick="openLightbox(this)" data-caption="Salle à manger">
-                        <img src="assets/Images/SalleAManger.jpg" alt="Salle à manger"/>
+                    <div data-animate data-delay="100" class="aspect-video photo-card" onclick="openLightbox(this)" data-caption="Salle à manger" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/SalleAManger-1600.webp" srcset="assets/optimized/SalleAManger-640.webp 640w, assets/optimized/SalleAManger-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Salle à manger"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
                 </div>
@@ -400,7 +396,7 @@
                     <div data-animate>
                         <div class="section-number mb-2">04</div>
                         <h2 class="font-headline text-4xl md:text-5xl italic text-white -mt-4">Chambre</h2>
-                        <p class="text-white/40 font-light text-sm mt-4 leading-relaxed">Un cocon de sérénité. Literie haut de gamme pour un sommeil parfait.</p>
+                        <p class="text-white/70 font-light text-sm mt-4 leading-relaxed">Un cocon de sérénité. Literie haut de gamme pour un sommeil parfait.</p>
                     </div>
                     <div data-animate data-delay="100" class="flex flex-wrap gap-2 md:justify-end">
                         <span class="feature-tag"><span class="material-symbols-outlined">bed</span>Lit queen size</span>
@@ -410,16 +406,16 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-2 gap-3 order-2 md:order-1">
-                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Chambre">
-                        <img src="assets/Images/chambreglobale.jpg" alt="Chambre"/>
+                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Chambre" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/chambreglobale-1600.webp" srcset="assets/optimized/chambreglobale-640.webp 640w, assets/optimized/chambreglobale-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Chambre"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Lit — vue large">
-                        <img src="assets/Images/LitLarge.jpg" alt="Lit"/>
+                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Lit — vue large" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/LitLarge-1600.webp" srcset="assets/optimized/LitLarge-640.webp 640w, assets/optimized/LitLarge-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Lit"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Lit — détail">
-                        <img src="assets/Images/LitZoom.jpg" alt="Lit zoom"/>
+                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Lit — détail" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/LitZoom-1600.webp" srcset="assets/optimized/LitZoom-640.webp 640w, assets/optimized/LitZoom-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Lit zoom"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
                 </div>
@@ -433,7 +429,7 @@
                     <div data-animate>
                         <div class="section-number mb-2">05</div>
                         <h2 class="font-headline text-4xl md:text-5xl italic text-white -mt-4">Salle de bain</h2>
-                        <p class="text-white/40 font-light text-sm mt-4 leading-relaxed">Spacieuse et lumineuse. Tout le nécessaire fourni.</p>
+                        <p class="text-white/70 font-light text-sm mt-4 leading-relaxed">Spacieuse et lumineuse. Tout le nécessaire fourni.</p>
                     </div>
                     <div data-animate data-delay="100" class="flex flex-wrap gap-2">
                         <span class="feature-tag"><span class="material-symbols-outlined">shower</span>Douche spacieuse</span>
@@ -442,16 +438,16 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-2 gap-3">
-                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Salle de bain">
-                        <img src="assets/Images/Baignoire.jpg" alt="Salle de bain"/>
+                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Salle de bain" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/Baignoire-1600.webp" srcset="assets/optimized/Baignoire-640.webp 640w, assets/optimized/Baignoire-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Salle de bain"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Lavabo">
-                        <img src="assets/Images/Lavabo.jpg" alt="Lavabo"/>
+                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Lavabo" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/Lavabo-1600.webp" srcset="assets/optimized/Lavabo-640.webp 640w, assets/optimized/Lavabo-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Lavabo"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="WC">
-                        <img src="assets/Images/Toilettes.jpg" alt="WC"/>
+                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="WC" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/Toilettes-1600.webp" srcset="assets/optimized/Toilettes-640.webp 640w, assets/optimized/Toilettes-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="WC"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
                 </div>
@@ -465,7 +461,7 @@
                     <div data-animate>
                         <div class="section-number mb-2">06</div>
                         <h2 class="font-headline text-4xl md:text-5xl italic text-white -mt-4">Le Jardin</h2>
-                        <p class="text-white/40 font-light text-sm mt-4 leading-relaxed">Un espace extérieur privé — votre coin de verdure en pleine ville.</p>
+                        <p class="text-white/70 font-light text-sm mt-4 leading-relaxed">Un espace extérieur privé — votre coin de verdure en pleine ville.</p>
                     </div>
                     <div data-animate data-delay="100" class="flex flex-wrap gap-2 md:justify-end">
                         <span class="feature-tag"><span class="material-symbols-outlined">yard</span>Jardin privé</span>
@@ -474,12 +470,12 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-2 gap-3 order-2 md:order-1">
-                    <div data-animate data-delay="100" class="col-span-2 aspect-[16/9] photo-card" onclick="openLightbox(this)" data-caption="Jardin privé">
-                        <img src="assets/Images/Jardin.jpg" alt="Jardin"/>
+                    <div data-animate data-delay="100" class="col-span-2 aspect-[16/9] photo-card" onclick="openLightbox(this)" data-caption="Jardin privé" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/Jardin-1600.webp" srcset="assets/optimized/Jardin-640.webp 640w, assets/optimized/Jardin-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Jardin"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-video col-span-2 photo-card" onclick="openLightbox(this)" data-caption="Espace vélos">
-                        <img src="assets/Images/velos.jpg" alt="Espace vélos"/>
+                    <div data-animate data-delay="200" class="aspect-video col-span-2 photo-card" onclick="openLightbox(this)" data-caption="Espace vélos" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/velos-1600.webp" srcset="assets/optimized/velos-640.webp 640w, assets/optimized/velos-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Espace vélos"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
                 </div>
@@ -493,7 +489,7 @@
                     <div data-animate>
                         <div class="section-number mb-2">07</div>
                         <h2 class="font-headline text-4xl md:text-5xl italic text-white -mt-4">Entrée</h2>
-                        <p class="text-white/40 font-light text-sm mt-4 leading-relaxed">Accès sécurisé à la résidence, dans un quartier calme.</p>
+                        <p class="text-white/70 font-light text-sm mt-4 leading-relaxed">Accès sécurisé à la résidence, dans un quartier calme.</p>
                     </div>
                     <div data-animate data-delay="100" class="flex flex-wrap gap-2">
                         <span class="feature-tag"><span class="material-symbols-outlined">lock</span>Accès sécurisé</span>
@@ -501,8 +497,8 @@
                     </div>
                 </div>
                 <div class="md:col-span-8">
-                    <div data-animate data-delay="100" class="aspect-video photo-card" onclick="openLightbox(this)" data-caption="Entrée du bâtiment">
-                        <img src="assets/Images/EntreeBatiment.jpg" alt="Entrée bâtiment"/>
+                    <div data-animate data-delay="100" class="aspect-video photo-card" onclick="openLightbox(this)" data-caption="Entrée du bâtiment" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/EntreeBatiment-1600.webp" srcset="assets/optimized/EntreeBatiment-640.webp 640w, assets/optimized/EntreeBatiment-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Entrée bâtiment"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
                 </div>
@@ -516,7 +512,7 @@
                     <div data-animate>
                         <div class="section-number mb-2">08</div>
                         <h2 class="font-headline text-4xl md:text-5xl italic text-white -mt-4">Garage</h2>
-                        <p class="text-white/40 font-light text-sm mt-4 leading-relaxed">Place privée sécurisée en sous-sol. Incluse dans toutes les réservations.</p>
+                        <p class="text-white/70 font-light text-sm mt-4 leading-relaxed">Place privée sécurisée en sous-sol. Incluse dans toutes les réservations.</p>
                     </div>
                     <div data-animate data-delay="100" class="flex flex-wrap gap-2 md:justify-end">
                         <span class="feature-tag"><span class="material-symbols-outlined">lock</span>Sécurisé</span>
@@ -525,28 +521,28 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-3 gap-3 order-2 md:order-1">
-                    <div data-animate data-delay="100" class="col-span-3 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Porte du garage">
-                        <img src="assets/Images/PorteGarage.jpg" alt="Porte garage"/>
+                    <div data-animate data-delay="100" class="col-span-3 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Porte du garage" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/PorteGarage-1600.webp" srcset="assets/optimized/PorteGarage-640.webp 640w, assets/optimized/PorteGarage-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Porte garage"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="150" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Porte ouverte">
-                        <img src="assets/Images/PorteOuverte.jpg" alt="Porte ouverte"/>
+                    <div data-animate data-delay="150" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Porte ouverte" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/PorteOuverte-1600.webp" srcset="assets/optimized/PorteOuverte-640.webp 640w, assets/optimized/PorteOuverte-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Porte ouverte"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Entrée garage">
-                        <img src="assets/Images/EntreeGarage.jpg" alt="Entrée garage"/>
+                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Entrée garage" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/EntreeGarage-1600.webp" srcset="assets/optimized/EntreeGarage-640.webp 640w, assets/optimized/EntreeGarage-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Entrée garage"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="250" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Virage garage">
-                        <img src="assets/Images/VirageGarage.jpg" alt="Virage garage"/>
+                    <div data-animate data-delay="250" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Virage garage" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/VirageGarage-1600.webp" srcset="assets/optimized/VirageGarage-640.webp 640w, assets/optimized/VirageGarage-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Virage garage"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Place numérotée 21">
-                        <img src="assets/Images/Place21.jpg" alt="Place 21"/>
+                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Place numérotée 21" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/Place21-1600.webp" srcset="assets/optimized/Place21-640.webp 640w, assets/optimized/Place21-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Place 21"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="350" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Accès ascenseur">
-                        <img src="assets/Images/PorteAscenceur.jpg" alt="Porte ascenseur"/>
+                    <div data-animate data-delay="350" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Accès ascenseur" role="button" tabindex="0" aria-label="Agrandir la photo">
+                        <img decoding="async" loading="lazy" src="assets/optimized/PorteAscenceur-1600.webp" srcset="assets/optimized/PorteAscenceur-640.webp 640w, assets/optimized/PorteAscenceur-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Porte ascenseur"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
                 </div>
@@ -557,15 +553,15 @@
 
     <!-- CTA finale -->
     <div data-animate class="mt-36 rounded-3xl overflow-hidden relative">
-        <img src="assets/Images/Jardin.jpg" alt="Jardin" class="absolute inset-0 w-full h-full object-cover opacity-25"/>
+        <img decoding="async" loading="lazy" src="assets/optimized/Jardin-1600.webp" srcset="assets/optimized/Jardin-640.webp 640w, assets/optimized/Jardin-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Jardin" class="absolute inset-0 w-full h-full object-cover opacity-25"/>
         <div class="absolute inset-0 bg-gradient-to-r from-[#131313] via-[#131313]/80 to-[#131313]/40"></div>
         <div class="relative z-10 p-12 md:p-20 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
             <div>
                 <span class="section-label block mb-4">Convaincu ?</span>
                 <h2 class="font-headline text-4xl md:text-5xl italic text-white">Réservez votre escale.</h2>
-                <p class="text-white/40 font-light mt-3 max-w-md">Disponibilités en temps réel — réservation instantanée et sécurisée.</p>
+                <p class="text-white/70 font-light mt-3 max-w-md">Disponibilités en temps réel — demande de réservation selon les dates et sécurisée.</p>
             </div>
-            <a href="index.html#reserver" class="btn-primary text-on-primary px-10 py-5 text-[11px] uppercase tracking-widest font-bold rounded-sm shrink-0">
+            <a href="./#reserver" class="btn-primary text-on-primary px-10 py-5 text-[11px] uppercase tracking-widest font-bold rounded-sm shrink-0">
                 Vérifier les disponibilités
             </a>
         </div>
@@ -698,5 +694,6 @@
     buildPhotoInventory();
 </script>
 
+<nav class="ep-mobile-nav" aria-label="Navigation rapide"><a href="./">Accueil</a><a href="gallerie.html">Photos</a><a href="local.html">Guide</a><a class="ep-mobile-cta" href="./#reserver">Réserver</a><a href="en.html" lang="en">EN</a></nav>
 </body>
 </html>

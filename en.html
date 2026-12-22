@@ -42,9 +42,9 @@
                 <a href="#avis" class="hover:text-primary transition-colors">Reviews</a>
             </div>
             <div class="flex items-center gap-3 text-[10px] font-bold tracking-widest uppercase">
-                <a href="./" onclick="localStorage.setItem('language_preference','fr');" class="opacity-40 hover:opacity-100">FR</a>
+                <a href="./" data-ep-action="language-fr" class="opacity-40 hover:opacity-100">FR</a>
                 <span class="opacity-20">|</span>
-                <button onclick="localStorage.setItem('language_preference','en'); location.reload();" class="text-primary border-b border-primary/40">EN</button>
+                <button data-ep-action="language-en-reload" class="text-primary border-b border-primary/40">EN</button>
             </div>
             <a href="#reserver" class="bg-primary text-[#131e8c] px-6 py-2 font-medium text-xs uppercase tracking-wider rounded-sm hover:scale-95 transition-transform">Book Now</a>
         </div>
@@ -150,7 +150,7 @@
                 <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
             </a>
         </div>
-        <div class="relative group cursor-pointer" onclick="window.location.href='local.html'">
+        <div class="relative group cursor-pointer" data-ep-action="local">
             <div class="aspect-video rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
                 <img decoding="async" loading="lazy" src="assets/optimized/thoiry-1600.webp" srcset="assets/optimized/thoiry-640.webp 640w, assets/optimized/thoiry-1600.webp 1280w" sizes="(max-width: 767px) 100vw, 50vw" class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" alt="Local Guide preview">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-8">

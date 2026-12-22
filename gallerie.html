@@ -196,15 +196,15 @@
      LIGHTBOX
 ════════════════════════════════════════════════════════ -->
 <div id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse photo">
-    <div id="lb-close" onclick="closeLightbox()" title="Fermer (Échap)">
+    <div id="lb-close" data-ep-action="close" title="Fermer (Échap)">
         <span class="material-symbols-outlined text-lg">close</span>
     </div>
     <div id="lb-counter" class="absolute top-20 left-1/2 -translate-x-1/2"></div>
-    <div id="lb-prev" class="lb-btn" onclick="lbNav(-1)" title="Photo précédente (←)">
+    <div id="lb-prev" class="lb-btn" data-ep-action="prev" title="Photo précédente (←)">
         <span class="material-symbols-outlined">chevron_left</span>
     </div>
     <img id="lightbox-img" alt="Photo agrandie"/>
-    <div id="lb-next" class="lb-btn" onclick="lbNav(1)" title="Photo suivante (→)">
+    <div id="lb-next" class="lb-btn" data-ep-action="next" title="Photo suivante (→)">
         <span class="material-symbols-outlined">chevron_right</span>
     </div>
     <div id="lb-caption"></div>
@@ -321,15 +321,15 @@
 
                 <!-- Photos -->
                 <div class="md:col-span-8 grid grid-cols-2 gap-3">
-                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Salon" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" data-ep-action="open" data-caption="Salon" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/Salon-1600.webp" srcset="assets/optimized/Salon-640.webp 640w, assets/optimized/Salon-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Salon"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Espace repas" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="200" class="aspect-square photo-card" data-ep-action="open" data-caption="Espace repas" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/SalleAManger-1600.webp" srcset="assets/optimized/SalleAManger-640.webp 640w, assets/optimized/SalleAManger-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Espace repas"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Entrée" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="300" class="aspect-square photo-card" data-ep-action="open" data-caption="Entrée" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/Entree-1600.webp" srcset="assets/optimized/Entree-640.webp 640w, assets/optimized/Entree-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Entrée"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
@@ -354,11 +354,11 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-1 gap-3 order-2 md:order-1">
-                    <div data-animate data-delay="100" class="aspect-video photo-card" onclick="openLightbox(this)" data-caption="Cuisine" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="100" class="aspect-video photo-card" data-ep-action="open" data-caption="Cuisine" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/Cuisine-1600.webp" srcset="assets/optimized/Cuisine-640.webp 640w, assets/optimized/Cuisine-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Cuisine"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-[21/9] photo-card" onclick="openLightbox(this)" data-caption="Cuisine — vue côté" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="200" class="aspect-[21/9] photo-card" data-ep-action="open" data-caption="Cuisine — vue côté" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/CuisineCote-1600.webp" srcset="assets/optimized/CuisineCote-640.webp 640w, assets/optimized/CuisineCote-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Cuisine côté"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
@@ -381,7 +381,7 @@
                     </div>
                 </div>
                 <div class="md:col-span-8">
-                    <div data-animate data-delay="100" class="aspect-video photo-card" onclick="openLightbox(this)" data-caption="Salle à manger" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="100" class="aspect-video photo-card" data-ep-action="open" data-caption="Salle à manger" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/SalleAManger-1600.webp" srcset="assets/optimized/SalleAManger-640.webp 640w, assets/optimized/SalleAManger-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Salle à manger"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
@@ -406,15 +406,15 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-2 gap-3 order-2 md:order-1">
-                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Chambre" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" data-ep-action="open" data-caption="Chambre" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/chambreglobale-1600.webp" srcset="assets/optimized/chambreglobale-640.webp 640w, assets/optimized/chambreglobale-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Chambre"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Lit — vue large" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="200" class="aspect-square photo-card" data-ep-action="open" data-caption="Lit — vue large" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/LitLarge-1600.webp" srcset="assets/optimized/LitLarge-640.webp 640w, assets/optimized/LitLarge-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Lit"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Lit — détail" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="300" class="aspect-square photo-card" data-ep-action="open" data-caption="Lit — détail" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/LitZoom-1600.webp" srcset="assets/optimized/LitZoom-640.webp 640w, assets/optimized/LitZoom-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Lit zoom"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
@@ -438,15 +438,15 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-2 gap-3">
-                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Salle de bain" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="100" class="col-span-2 aspect-video photo-card" data-ep-action="open" data-caption="Salle de bain" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/Baignoire-1600.webp" srcset="assets/optimized/Baignoire-640.webp 640w, assets/optimized/Baignoire-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Salle de bain"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Lavabo" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="200" class="aspect-square photo-card" data-ep-action="open" data-caption="Lavabo" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/Lavabo-1600.webp" srcset="assets/optimized/Lavabo-640.webp 640w, assets/optimized/Lavabo-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Lavabo"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="WC" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="300" class="aspect-square photo-card" data-ep-action="open" data-caption="WC" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/Toilettes-1600.webp" srcset="assets/optimized/Toilettes-640.webp 640w, assets/optimized/Toilettes-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="WC"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
@@ -470,11 +470,11 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-2 gap-3 order-2 md:order-1">
-                    <div data-animate data-delay="100" class="col-span-2 aspect-[16/9] photo-card" onclick="openLightbox(this)" data-caption="Jardin privé" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="100" class="col-span-2 aspect-[16/9] photo-card" data-ep-action="open" data-caption="Jardin privé" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/Jardin-1600.webp" srcset="assets/optimized/Jardin-640.webp 640w, assets/optimized/Jardin-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Jardin"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-video col-span-2 photo-card" onclick="openLightbox(this)" data-caption="Espace vélos" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="200" class="aspect-video col-span-2 photo-card" data-ep-action="open" data-caption="Espace vélos" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/velos-1600.webp" srcset="assets/optimized/velos-640.webp 640w, assets/optimized/velos-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Espace vélos"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
@@ -497,7 +497,7 @@
                     </div>
                 </div>
                 <div class="md:col-span-8">
-                    <div data-animate data-delay="100" class="aspect-video photo-card" onclick="openLightbox(this)" data-caption="Entrée du bâtiment" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="100" class="aspect-video photo-card" data-ep-action="open" data-caption="Entrée du bâtiment" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/EntreeBatiment-1600.webp" srcset="assets/optimized/EntreeBatiment-640.webp 640w, assets/optimized/EntreeBatiment-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Entrée bâtiment"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
@@ -521,27 +521,27 @@
                     </div>
                 </div>
                 <div class="md:col-span-8 grid grid-cols-3 gap-3 order-2 md:order-1">
-                    <div data-animate data-delay="100" class="col-span-3 aspect-video photo-card" onclick="openLightbox(this)" data-caption="Porte du garage" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="100" class="col-span-3 aspect-video photo-card" data-ep-action="open" data-caption="Porte du garage" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/PorteGarage-1600.webp" srcset="assets/optimized/PorteGarage-640.webp 640w, assets/optimized/PorteGarage-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Porte garage"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="150" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Porte ouverte" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="150" class="aspect-square photo-card" data-ep-action="open" data-caption="Porte ouverte" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/PorteOuverte-1600.webp" srcset="assets/optimized/PorteOuverte-640.webp 640w, assets/optimized/PorteOuverte-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Porte ouverte"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="200" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Entrée garage" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="200" class="aspect-square photo-card" data-ep-action="open" data-caption="Entrée garage" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/EntreeGarage-1600.webp" srcset="assets/optimized/EntreeGarage-640.webp 640w, assets/optimized/EntreeGarage-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Entrée garage"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="250" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Virage garage" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="250" class="aspect-square photo-card" data-ep-action="open" data-caption="Virage garage" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/VirageGarage-1600.webp" srcset="assets/optimized/VirageGarage-640.webp 640w, assets/optimized/VirageGarage-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Virage garage"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="300" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Place numérotée 21" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="300" class="aspect-square photo-card" data-ep-action="open" data-caption="Place numérotée 21" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/Place21-1600.webp" srcset="assets/optimized/Place21-640.webp 640w, assets/optimized/Place21-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Place 21"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
-                    <div data-animate data-delay="350" class="aspect-square photo-card" onclick="openLightbox(this)" data-caption="Accès ascenseur" role="button" tabindex="0" aria-label="Agrandir la photo">
+                    <div data-animate data-delay="350" class="aspect-square photo-card" data-ep-action="open" data-caption="Accès ascenseur" role="button" tabindex="0" aria-label="Agrandir la photo">
                         <img decoding="async" loading="lazy" src="assets/optimized/PorteAscenceur-1600.webp" srcset="assets/optimized/PorteAscenceur-640.webp 640w, assets/optimized/PorteAscenceur-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Porte ascenseur"/>
                         <div class="photo-overlay"><div class="photo-overlay-icon"><span class="material-symbols-outlined text-sm">zoom_in</span></div></div>
                     </div>
@@ -573,7 +573,7 @@
 </main>
 
 <!-- Back to top -->
-<button id="backToTop" onclick="scrollToTop()"
+<button id="backToTop" data-ep-action="top"
         class="fixed bottom-8 left-8 z-[60] w-11 h-11 rounded-full flex items-center justify-center text-white transition-all duration-400"
         style="background: rgba(189,194,255,0.1); border: 1px solid rgba(189,194,255,0.2);">
     <span class="material-symbols-outlined text-primary text-lg">arrow_upward</span>
@@ -582,117 +582,7 @@
 <!-- ═══════════════════════════════════════════════════════
      SCRIPTS
 ════════════════════════════════════════════════════════ -->
-<script>
-    /* ── Photo inventory for lightbox navigation ── */
-    const allPhotos = [];
-    let currentLbIndex = 0;
-
-    function buildPhotoInventory() {
-        document.querySelectorAll('.photo-card').forEach((card, i) => {
-            const img = card.querySelector('img');
-            const caption = card.dataset.caption || '';
-            allPhotos.push({ src: img.src, caption });
-            card.dataset.lbIndex = i;
-        });
-        const total = allPhotos.length;
-        const el = document.getElementById('photo-total-count');
-        if (el) el.textContent = total + ' photos';
-    }
-
-    /* ── Lightbox ── */
-    function openLightbox(card) {
-        currentLbIndex = parseInt(card.dataset.lbIndex);
-        renderLightbox();
-        document.getElementById('lightbox').classList.add('open');
-        document.body.style.overflow = 'hidden';
-    }
-
-    function renderLightbox() {
-        const data = allPhotos[currentLbIndex];
-        const img = document.getElementById('lightbox-img');
-        img.style.animation = 'none';
-        img.src = data.src;
-        img.alt = data.caption;
-        void img.offsetWidth; // reflow to retrigger animation
-        img.style.animation = '';
-        document.getElementById('lb-caption').textContent = data.caption;
-        document.getElementById('lb-counter').textContent = (currentLbIndex + 1) + ' / ' + allPhotos.length;
-    }
-
-    function lbNav(dir) {
-        currentLbIndex = (currentLbIndex + dir + allPhotos.length) % allPhotos.length;
-        renderLightbox();
-    }
-
-    function closeLightbox() {
-        document.getElementById('lightbox').classList.remove('open');
-        document.body.style.overflow = '';
-    }
-
-    document.getElementById('lightbox').addEventListener('click', function(e) {
-        if (e.target === this) closeLightbox();
-    });
-
-    document.addEventListener('keydown', e => {
-        if (!document.getElementById('lightbox').classList.contains('open')) return;
-        if (e.key === 'Escape') closeLightbox();
-        if (e.key === 'ArrowRight') lbNav(1);
-        if (e.key === 'ArrowLeft')  lbNav(-1);
-    });
-
-    /* ── Entrance animations ── */
-    const animObs = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                animObs.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('[data-animate]').forEach(el => animObs.observe(el));
-
-    /* ── Active room pill on scroll ── */
-    const sections = document.querySelectorAll('.gallery-section');
-    const pills    = document.querySelectorAll('.room-pill');
-
-    const sectionObs = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const room = entry.target.dataset.room;
-                pills.forEach(p => {
-                    p.classList.toggle('active', p.dataset.target === room);
-                });
-                // Scroll active pill into view in the pill bar
-                const activePill = document.querySelector(`.room-pill[data-target="${room}"]`);
-                if (activePill) activePill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
-            }
-        });
-    }, { rootMargin: '-30% 0px -60% 0px' });
-    sections.forEach(s => sectionObs.observe(s));
-
-    /* ── Scroll progress bar ── */
-    window.addEventListener('scroll', () => {
-        const total = document.documentElement.scrollHeight - window.innerHeight;
-        const pct   = total > 0 ? (window.scrollY / total) * 100 : 0;
-        document.getElementById('progress-bar').style.width = pct + '%';
-
-        // Back to top
-        const btn = document.getElementById('backToTop');
-        btn.classList.toggle('show', window.scrollY > 400);
-    }, { passive: true });
-
-    /* ── Hero parallax ── */
-    const heroImg = document.getElementById('hero-img');
-    window.addEventListener('scroll', () => {
-        const y = window.scrollY;
-        if (y < window.innerHeight) heroImg.style.transform = `scale(1.05) translateY(${y * 0.1}px)`;
-    }, { passive: true });
-
-    function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
-
-    /* ── Init ── */
-    buildPhotoInventory();
-</script>
+<script defer src="assets/escale-gallerie.js"></script>
 
 <nav class="ep-mobile-nav" aria-label="Navigation rapide"><a href="./">Accueil</a><a href="gallerie.html">Photos</a><a href="local.html">Guide</a><a class="ep-mobile-cta" href="./#reserver">Réserver</a><a href="en.html" lang="en">EN</a></nav>
 </body>

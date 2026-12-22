@@ -12,4 +12,9 @@ for(const form of document.querySelectorAll('[data-ep-booking]')){
 }
 for(const card of document.querySelectorAll('.photo-card[role="button"]')){card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click();}});}
 for(const anchor of document.querySelectorAll('a[href*="wa.me"]')){if(!anchor.getAttribute('aria-label'))anchor.setAttribute('aria-label',document.documentElement.lang==='en'?'Contact via WhatsApp':'Contacter via WhatsApp');}
+for(const el of document.querySelectorAll('[data-ep-action]')){
+ const action=el.dataset.epAction;
+ if(action.startsWith('language-'))el.addEventListener('click',()=>{try{localStorage.setItem('language_preference',action.split('-')[1]);}catch{}if(action.endsWith('-reload'))location.reload();});
+ if(action==='local'||action==='home')el.addEventListener('click',()=>{location.href=action==='local'?'local.html':'index.html';});
+}
 })();

@@ -6,7 +6,7 @@
     "build": "node build.mjs && tailwindcss -c tailwind.config.cjs -i tailwind.input.css -o dist/assets/tailwind.css --minify"
   },
   "devDependencies": {
-    "tailwindcss": "3.4.17",
+    "tailwindcss": "4.3.5",
     "@tailwindcss/forms": "0.5.10",
     "@tailwindcss/container-queries": "0.1.1"
   }
